@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback & Ratings | StudySync</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/feedback.css">
+</head>
+<body>
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <h2 class="logo">StudySync</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="find-buddies.html">Find Buddies</a>
+            <a href="invitations.html">Invitations</a>
+            <a href="groups.html">Study Groups</a>
+            <a href="feedback.html" class="active">Feedback</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Feedback & Ratings</h1>
+                <p>Share your experience and help improve your study sessions.</p>
+            </div>
+            <div class="user-profile">Student</div>
+        </header>
+
+        <section class="feedback-summary">
+            <div class="summary-card">
+                <h3>Average Rating</h3>
+                <h2 id="averageRating">0.0 ★</h2>
+            </div>
+
+            <div class="summary-card">
+                <h3>Total Reviews</h3>
+                <h2 id="totalReviews">0</h2>
+            </div>
+        </section>
+
+        <section class="feedback-container">
+
+            <div class="feedback-form-card">
+                <h2>Submit Your Feedback</h2>
+                <p>Tell us about your latest study session.</p>
+
+                <form id="feedbackForm">
+
+                    <label for="sessionSelect">Select Study Session</label>
+                    <select id="sessionSelect" required>
+                        <option value="">Choose a session</option>
+                        <label for="sessionSelect">Select Study Session</label>
+
+<select id="sessionSelect" required>
+    <option value="">Loading study sessions...</option>
+</select>
+                    </select>
+
+                    <label>Rate Your Experience</label>
+
+                    <div class="star-rating" id="starRating">
+                        <button type="button" data-rating="1">★</button>
+                        <button type="button" data-rating="2">★</button>
+                        <button type="button" data-rating="3">★</button>
+                        <button type="button" data-rating="4">★</button>
+                        <button type="button" data-rating="5">★</button>
+                    </div>
+
+                    <p id="ratingMessage">Select your rating.</p>
+
+                    <label for="feedbackComment">Your Feedback</label>
+                    <textarea
+                        id="feedbackComment"
+                        placeholder="Share your study session experience..."
+                        rows="5"
+                        required
+                    ></textarea>
+
+                    <button type="submit" class="submit-btn">
+                        Submit Feedback
+                    </button>
+
+                    <p id="formMessage" aria-live="polite"></p>
+
+                </form>
+            </div>
+
+            <div class="reviews-card">
+                <h2>Recent Feedback</h2>
+                <div id="reviewsList"></div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/feedback.js"></script>
+
+</body>
+</html>

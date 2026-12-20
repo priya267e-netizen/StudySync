@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile | StudySync</title>
+  <link rel="stylesheet" href="css/auth.css">
+  <style>
+    .profile-card {
+      max-width: 600px;
+    }
+
+    .profile-form select,
+    .profile-form textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #d9dced;
+      border-radius: 8px;
+      font: inherit;
+      margin-bottom: 8px;
+    }
+
+    .profile-form textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .profile-form fieldset {
+      border: 1px solid #d9dced;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 8px 0;
+    }
+
+    .profile-form legend {
+      font-weight: bold;
+      padding: 0 5px;
+    }
+
+    .choice {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin: 8px 12px 8px 0;
+      font-size: 14px;
+    }
+
+    .choice input {
+      width: auto;
+    }
+  </style>
+  
+</head>
+
+<body>
+  <header class="auth-header">
+    <a class="logo" href="index.html">StudySync</a>
+    <a class="back-link" href="index.html">Home</a>
+  </header>
+
+  <main class="auth-container">
+    <section class="auth-card profile-card">
+      <h1>Complete Your Profile</h1>
+      <p class="subtitle">
+        Tell us about your learning interests so we can find your study partners.
+      </p>
+
+      <form class="auth-form profile-form" id="profileForm">
+
+        <label for="studentName">Full Name</label>
+        <input type="text" id="studentName"
+          placeholder="Enter your full name" required>
+
+        <label for="department">Department</label>
+        <input type="text" id="department"
+          placeholder="Example: Computer Science" required>
+
+        <label for="year">Academic Year</label>
+        <select id="year" required>
+          <option value="">Select your year</option>
+          <option>First Year</option>
+          <option>Second Year</option>
+          <option>Third Year</option>
+          <option>Final Year</option>
+        </select>
+
+        <label for="courses">Courses You Are Studying</label>
+        <textarea id="courses"
+          placeholder="Example: DBMS, Data Structures, Python"
+          required></textarea>
+
+        <fieldset>
+          <legend>Available Study Days</legend>
+          <label class="choice">
+            <input type="checkbox" name="days" value="Monday"> Monday
+          </label>
+          <label class="choice">
+            <input type="checkbox" name="days" value="Tuesday"> Tuesday
+          </label>
+          <label class="choice">
+            <input type="checkbox" name="days" value="Wednesday"> Wednesday
+          </label>
+          <label class="choice">
+            <input type="checkbox" name="days" value="Thursday"> Thursday
+          </label>
+          <label class="choice">
+            <input type="checkbox" name="days" value="Friday"> Friday
+          </label>
+          <label class="choice">
+            <input type="checkbox" name="days" value="Saturday"> Saturday
+          </label>
+          <label class="choice">
+            <input type="checkbox" name="days" value="Sunday"> Sunday
+          </label>
+        </fieldset>
+
+        <label for="studyTime">Preferred Study Time</label>
+        <select id="studyTime" required>
+          <option value="">Select a time</option>
+          <option value="Morning">Morning</option>
+          <option value="Afternoon">Afternoon</option>
+          <option value="Evening">Evening</option>
+          <option value="Night">Night</option>
+        </select>
+
+        <label for="goals">Your Learning Goals</label>
+        <textarea id="goals"
+          placeholder="Example: Semester exams, DSA practice, interview preparation"
+          required></textarea>
+
+        <button type="submit" class="auth-button">
+          Save Profile
+        </button>
+
+        <p id="profileMessage" class="form-message"
+          aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/profile.js"></script>
+
+</body>
+</html>

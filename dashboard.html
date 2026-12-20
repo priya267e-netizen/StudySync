@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | StudySync</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">StudySync</a>
+
+    <nav>
+      <a class="active" href="dashboard.html">Dashboard</a>
+      <a href="find-buddies.html">Find Buddies</a>
+      <a href="invitations.html">Invitations</a>
+      <a href="groups.html">My Groups</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+
+    <a href="login.html" class="logout">Logout</a>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h1>Dashboard</h1>
+        <p>Your learning journey starts here.</p>
+      </div>
+      <div class="user-avatar">S</div>
+    </header>
+
+    <section class="welcome-section">
+      <h2 id="welcomeName">Welcome to StudySync!</h2>
+      <p>Learn together, grow together. Find your perfect study partner.</p>
+      <a href="find-buddies.html" class="primary-button">
+        Find Study Buddies →
+      </a>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span>👥</span>
+        <h3 id="buddyCount">0</h3>
+        <p>Study Buddies</p>
+      </div>
+
+      <div class="stat-card">
+        <span>✉️</span>
+        <h3 id="invitationCount">0</h3>
+        <p>Pending Invitations</p>
+      </div>
+
+      <div class="stat-card">
+        <span>📚</span>
+        <h3 id="groupCount">0</h3>
+        <p>Study Groups</p>
+      </div>
+
+      <div class="stat-card">
+        <span>📅</span>
+        <h3 id="sessionCount">0</h3>
+        <p>Upcoming Sessions</p>
+      </div>
+    </section>
+
+    <section class="dashboard-grid">
+
+      <div class="content-card">
+        <h2>Quick Actions</h2>
+        <a href="find-buddies.html">🔍 Find Study Buddies</a>
+        <a href="invitations.html">✉️ View Invitations</a>
+        <a href="groups.html">👥 Open My Groups</a>
+        <a href="profile.html">⚙️ Update Profile</a>
+      </div>
+
+      <div class="content-card">
+        <h2>Upcoming Study Sessions</h2>
+        <p class="empty-message">
+          No upcoming sessions yet.
+        </p>
+        <a href="groups.html" class="text-link">
+          Explore Study Groups →
+        </a>
+      </div>
+
+    </section>
+
+    <footer>
+      © 2026 StudySync. Learn Together, Grow Together.
+    </footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

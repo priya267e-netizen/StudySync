@@ -1,0 +1,161 @@
+
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.page-heading p {
+  color: #777;
+}
+
+.search-panel {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.search-panel input,
+.search-panel select {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #dedfed;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.search-button,
+.invite-button {
+  background: #5146d8;
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+
+.results-heading h2 {
+  font-size: 21px;
+}
+
+.results-heading span {
+  color: #777;
+  font-size: 14px;
+}
+
+.buddy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.buddy-card {
+  background: white;
+  padding: 22px;
+  border-radius: 13px;
+  box-shadow: 0 3px 15px rgba(20, 20, 60, 0.05);
+}
+
+.buddy-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 18px;
+}
+
+.buddy-avatar {
+  width: 48px;
+  height: 48px;
+  background: #eeedff;
+  color: #5146d8;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.buddy-info h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.buddy-info p {
+  font-size: 13px;
+  color: #777;
+}
+
+.match-score {
+  background: #e9f8ef;
+  color: #21834b;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.buddy-details p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.invite-button {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.invite-button:disabled {
+  background: #888;
+  cursor: default;
+}
+
+.empty-state {
+  background: white;
+  border-radius: 12px;
+  padding: 35px;
+  text-align: center;
+  color: #777;
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 1000px) {
+  .buddy-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-panel {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .buddy-grid,
+  .search-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .results-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

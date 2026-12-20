@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitations | StudySync</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/invitations.css">
+  
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">StudySync</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="find-buddies.html">Find Buddies</a>
+      <a class="active" href="invitations.html">Invitations</a>
+      <a href="groups.html">My Groups</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+    <a href="login.html" class="logout">Logout</a>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="invitation-heading">
+      <h1>Study Invitations</h1>
+      <p>Connect with students and build your study community.</p>
+    </header>
+
+    <section class="invitation-stats">
+      <div class="invitation-stat">
+        <h2 id="pendingCount">0</h2>
+        <p>Pending Requests</p>
+      </div>
+
+      <div class="invitation-stat">
+        <h2 id="acceptedCount">0</h2>
+        <p>Accepted Requests</p>
+      </div>
+
+      <div class="invitation-stat">
+        <h2 id="rejectedCount">0</h2>
+        <p>Rejected Requests</p>
+      </div>
+    </section>
+
+    <section class="invitation-section">
+      <h2>Received Invitations</h2>
+      <div id="receivedList" class="invitation-list"></div>
+    </section>
+
+    <section class="invitation-section">
+      <h2>Sent Invitations</h2>
+      <div id="sentList" class="invitation-list"></div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/invitations.js"></script>
+
+</body>
+</html>

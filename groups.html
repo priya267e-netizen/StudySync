@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Study Groups | StudySync</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/groups.css">
+  
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">StudySync</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="find-buddies.html">Find Buddies</a>
+      <a href="invitations.html">Invitations</a>
+      <a class="active" href="groups.html">My Groups</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+    <a href="login.html" class="logout">Logout</a>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="groups-heading">
+      <div>
+        <h1>My Study Groups</h1>
+        <p>Learn, collaborate and achieve your goals together.</p>
+      </div>
+      <button class="create-button" id="createGroupButton">
+        + Create Group
+      </button>
+    </header>
+
+    <section class="group-summary">
+      <div>
+        <h2 id="totalGroups">0</h2>
+        <p>Total Groups</p>
+      </div>
+      <div>
+        <h2 id="totalMembers">0</h2>
+        <p>Total Members</p>
+      </div>
+    </section>
+
+    <section class="group-section">
+      <h2>Your Groups</h2>
+      <div id="groupList" class="group-grid"></div>
+    </section>
+
+    <dialog id="groupDialog" class="group-dialog">
+      <form id="createGroupForm">
+        <h2>Create a Study Group</h2>
+
+        <label for="groupName">Group Name</label>
+        <input id="groupName" type="text"
+          placeholder="Example: DBMS Study Team" required>
+
+        <label for="groupCourse">Course</label>
+        <input id="groupCourse" type="text"
+          placeholder="Example: DBMS" required>
+
+        <label for="groupGoal">Group Goal</label>
+        <textarea id="groupGoal"
+          placeholder="What will your group work towards?" required></textarea>
+
+        <div class="dialog-actions">
+          <button type="button" id="cancelGroupButton">Cancel</button>
+          <button type="submit" class="create-button">Create Group</button>
+        </div>
+      </form>
+    </dialog>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/groups.js"></script>
+
+</body>
+</html>

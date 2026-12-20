@@ -1,0 +1,147 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6ff;
+  color: #20243a;
+  min-height: 100vh;
+}
+
+.auth-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #5146d8;
+  text-decoration: none;
+}
+
+.back-link {
+  color: #555;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.auth-container {
+  min-height: calc(100vh - 75px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 16px;
+}
+
+.auth-card {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(30, 35, 80, 0.08);
+}
+
+.auth-icon {
+  font-size: 38px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.auth-card h1 {
+  text-align: center;
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #777;
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 28px;
+  line-height: 1.5;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-form label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d9dced;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: #5146d8;
+  box-shadow: 0 0 0 3px rgba(81, 70, 216, 0.1);
+}
+
+.auth-button {
+  margin-top: 15px;
+  padding: 14px;
+  background: #5146d8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-button:hover {
+  background: #4035bd;
+}
+
+.switch-text {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+  color: #666;
+}
+
+.switch-text a {
+  color: #5146d8;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.form-message {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #5146d8;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .auth-header {
+    padding: 18px 5%;
+  }
+
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .auth-card h1 {
+    font-size: 23px;
+  }
+}

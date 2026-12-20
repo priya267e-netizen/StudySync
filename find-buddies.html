@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Find Study Buddies | StudySync</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/buddies.css">
+ 
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">StudySync</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a class="active" href="find-buddies.html">Find Buddies</a>
+      <a href="invitations.html">Invitations</a>
+      <a href="groups.html">My Groups</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+    <a href="login.html" class="logout">Logout</a>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="page-heading">
+      <div>
+        <h1>Find Study Buddies</h1>
+        <p>Discover students who match your learning style and goals.</p>
+      </div>
+    </header>
+
+    <section class="search-panel">
+      <input type="text" id="searchInput"
+        placeholder="Search students by name...">
+
+      <select id="courseFilter">
+        <option value="">All Courses</option>
+        <option value="DBMS">DBMS</option>
+        <option value="Data Structures">Data Structures</option>
+        <option value="Python">Python</option>
+        <option value="Java">Java</option>
+      </select>
+
+      <select id="timeFilter">
+        <option value="">All Study Times</option>
+        <option value="Morning">Morning</option>
+        <option value="Afternoon">Afternoon</option>
+        <option value="Evening">Evening</option>
+        <option value="Night">Night</option>
+      </select>
+
+      <button id="searchButton" class="search-button">
+        Search
+      </button>
+    </section>
+
+    <div class="results-heading">
+      <h2>Recommended Students</h2>
+      <span id="resultCount">0 students found</span>
+    </div>
+    
+<section id="buddyList" class="buddy-grid">
+    <p>Loading study buddies...</p>
+</section>
+    
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/buddies.js"></script>
+
+</body>
+</html>

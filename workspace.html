@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Group Workspace | StudySync</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/workspace.css">
+  
+</head>
+<body>
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">StudySync</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="find-buddies.html">Find Buddies</a>
+      <a href="invitations.html">Invitations</a>
+      <a class="active" href="groups.html">My Groups</a>
+      <a href="profile.html">My Profile</a>
+    </nav>
+    <a href="login.html" class="logout">Logout</a>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="workspace-heading">
+      <div>
+        <a href="groups.html" class="back-link">← Back to Groups</a>
+        <h1 id="groupTitle">DBMS Study Team</h1>
+        <p id="groupDescription">
+          Collaborate and prepare for your semester examinations.
+        </p>
+      </div>
+    </header>
+
+    <section class="workspace-stats">
+      <div class="workspace-stat">
+        <h2 id="memberCount">4</h2>
+        <p>Group Members</p>
+      </div>
+      <div class="workspace-stat">
+        <h2 id="topicCount">0</h2>
+        <p>Study Topics</p>
+      </div>
+      <div class="workspace-stat">
+        <h2 id="sessionCount">0</h2>
+        <p>Scheduled Sessions</p>
+      </div>
+    </section>
+
+    <section class="workspace-grid">
+
+      <div class="workspace-card">
+        <div class="section-heading">
+          <h2>Shared Study Topics</h2>
+        </div>
+
+        <form id="topicForm" class="add-form">
+          <input type="text" id="topicInput"
+            placeholder="Enter a new study topic..." required>
+          <button type="submit">Add Topic</button>
+        </form>
+
+        <div id="topicList" class="topic-list"></div>
+      </div>
+
+      <div class="workspace-card">
+        <div class="section-heading">
+          <h2>Schedule a Study Session</h2>
+        </div>
+
+        <form id="sessionForm" class="session-form">
+
+          <label for="sessionTitle">Session Topic</label>
+          <input type="text" id="sessionTitle"
+            placeholder="Example: DBMS Normalization" required>
+
+          <label for="sessionDate">Session Date</label>
+          <input type="date" id="sessionDate" required>
+
+          <label for="sessionStartTime">Start Time</label>
+          <input type="time" id="sessionStartTime" required>
+
+          <label for="sessionEndTime">End Time</label>
+          <input type="time" id="sessionEndTime" required>
+
+          <button type="submit">Schedule Session</button>
+        </form>
+      </div>
+
+    </section>
+
+    <section class="workspace-card sessions-section">
+      <h2>Upcoming Study Sessions</h2>
+      <div id="sessionList" class="session-list"></div>
+    </section>
+
+    <section class="workspace-card members-section">
+      <h2>Group Members</h2>
+      <div class="member-list">
+        <div class="member-item">
+          <span class="member-avatar">S</span>
+          <div>
+            <h3>Student</h3>
+            <p>Group Creator</p>
+          </div>
+        </div>
+        <div class="member-item">
+          <span class="member-avatar">A</span>
+          <div>
+            <h3>Arun Kumar</h3>
+            <p>Member</p>
+          </div>
+        </div>
+        <div class="member-item">
+          <span class="member-avatar">M</span>
+          <div>
+            <h3>Meena</h3>
+            <p>Member</p>
+          </div>
+        </div>
+        <div class="member-item">
+          <span class="member-avatar">R</span>
+          <div>
+            <h3>Rahul</h3>
+            <p>Member</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/workspace.js"></script>
+
+</body>
+</html>
